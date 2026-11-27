@@ -1,0 +1,74 @@
+{
+  "ast_audit": {
+    "violations": 0
+  },
+  "certificate_count": 16,
+  "certificates": [
+    {
+      "name": "01_rational_cs_identity_and_tightness",
+      "sha256": "21726b9f545da86122435a3a125ff05e5caa6a9517320ada647032dc120fa941"
+    },
+    {
+      "name": "02_cs_strictly_beats_pinsker_pade",
+      "sha256": "33f38044f448080f3669eb2e9cc982bd07d0b76f091e3e943fe5890d7961798b"
+    },
+    {
+      "name": "03_gadget_8x_sharpening_kappa_d",
+      "sha256": "8699722ab605989d0755e70c9b64a9fd91de7c4504cfc69a2fb498dfe5810489"
+    },
+    {
+      "name": "04_gadget_8x_sharpening_kappa_V",
+      "sha256": "00958545a37bdd1a9eeac182e59a9d1240da65bc1185b1a459933c8327353aa8"
+    },
+    {
+      "name": "05_reweighted_cs_and_amgm",
+      "sha256": "960165eba330d972e28ed957ec887db3a98b5236e8c993835ea4055d5ce4572f"
+    },
+    {
+      "name": "06_delta_nfce_kappa_d_regime",
+      "sha256": "daef06bb44d0a5150623d603703d7af61cf32ecfa92272f5d8fb4391bf8b660c"
+    },
+    {
+      "name": "07_delta_nfce_kappa_plus_regime",
+      "sha256": "9fa875503815e9f73b5784edd6f0def314d593b6e9ff4c8f4e541fe7a9785e2f"
+    },
+    {
+      "name": "08_delta_nfce_concrete_perturbed_plan",
+      "sha256": "43a8dc934933c232c229ca743eb5e5cd996d5b01f92e4ef98736682a8623f342"
+    },
+    {
+      "name": "09_hadamard_gap_sharpening",
+      "sha256": "d49b2c5032a4e6e4fee736d8e2123d09278e649270c573e2c169e670602763f2"
+    },
+    {
+      "name": "10_exp_family_exact_primal",
+      "sha256": "ae2f44c8db2f1b2c458169d089b920e532370657e7b6e911a148abec5bc3c421"
+    },
+    {
+      "name": "11_exp_family_exact_farkas_dual",
+      "sha256": "977266ba95f4a9bd4c42050585faa46e824720093b8498b5355dc2cc503c3e15"
+    },
+    {
+      "name": "12_exp_family_exact_linear_system_uniqueness",
+      "sha256": "3a93b194d3bd2a69a5aad457f87543b8f15e354f08252c3bac6aac243848c7df"
+    },
+    {
+      "name": "13_universal_V2_over_4_totality",
+      "sha256": "34d6a678b2d31884f1e1e142d288fa287464b2a8c632ed11805d3315356b5260"
+    },
+    {
+      "name": "14_infinite_kappa_V_failure_and_b_ary_optimality",
+      "sha256": "5007d65505f9d3af8e0dc869ce39355fe494bbaa409a492c78b8e7a5209464d9"
+    },
+    {
+      "name": "15_permissive_subquadratic_slack_ppad",
+      "sha256": "cac9cf564c61d92ef387c666c6d45279022cf56fc05fcefa1638c865de4384f6"
+    },
+    {
+      "name": "16_multiplicative_slack_barrier",
+      "sha256": "7e0da83f4fa14fc849beb9f74a084b60171eeac770b5f182908b6130c01e8c36"
+    }
+  ],
+  "manifest_sha256": "79e08d8b349b9f8ea34c07889728612527d52dd589afab40a76f0c59c5259626",
+  "paper": "Paper 139: NFCE PPAD Rational Decoding, Gap, and Support Barriers"
+}
